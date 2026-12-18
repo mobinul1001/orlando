@@ -500,3 +500,5 @@ a.bx h3,a.bx p,a.bx .more{text-decoration:none}
 .bx-air h3{color:#fff}
 .bx-taxi h3{color:var(--ink)}
 .bx-air .mark-bg{text-decoration:none}
+.fbot a{color:var(--amber);text-decoration:underline;text-underline-offset:3px}
+.fbot a:hover{color:#fff}
